@@ -14,6 +14,7 @@
     "summary": "npm run build && node dist/cli/summary.js",
     "backfill": "npm run build && node dist/cli/backfill.js",
     "deduplicate": "npm run build && node dist/cli/dedup.js",
+    "command:plan": "npm run build && node dist/command-plan/cli.js",
     "bundle": "tsup",
     "bundle:all": "tsup --config tsup.config.ts",
     "twitter:plan": "tsx src/cli/twitter-plan.ts",
